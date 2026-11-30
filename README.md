@@ -72,7 +72,7 @@ RTL design, simulation and logic synthesis are completed. Physical design (floor
 
 ## Authors
 
-- Manjunath H J
+Manjunath H J
 
 ## Reference
 
